@@ -1,7 +1,7 @@
-# Hello, I'm Maycon 👋
+# Hello, I'm Maycon 👽
 
 💻 Cybersecurity Student  
-🎓 Technical Degree in Information Technology  
+🎓 Technical Degree in Information Technology (IT) 
 🔐 Interested in Cybersecurity, Networking and Ethical Hacking  
 
 ## Skills
@@ -12,6 +12,9 @@
 
 ## Experience
 Technical Support – DNIT
+• Provided technical support for users
+• Troubleshooting hardware and software issues
+• Assisted with system maintenance
 
 ## Currently learning
 - Cybersecurity
