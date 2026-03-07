@@ -1,8 +1,9 @@
 # Hello, I'm Maycon 👽
 
 💻 Cybersecurity Student  
-🎓 Technical Degree in Information Technology (IT)
+🎓 Technical Degree in Information Technology  
 🔐 Interested in Cybersecurity, Networking and Ethical Hacking  
+
 
 ## Skills
 - Linux
